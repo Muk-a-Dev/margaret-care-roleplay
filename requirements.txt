@@ -1,0 +1,9 @@
+google-genai==3.12.0
+fastapi==0.169.1
+uvicorn==0.58.0
+pydantic==2.14.4
+python-dotenv==1.2.5
+pytest==9.2.0
+httpx==0.29.0
+# Newest version with a prebuilt package for Intel Macs
+cryptography==48.0.1

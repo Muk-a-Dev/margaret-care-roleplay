@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A conversation with Margaret</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-view="intro">
+  <main>
+    <section id="intro" class="page">
+      <p class="label">Care communication practice</p>
+      <h1>A conversation with Margaret</h1>
+      <p class="lead">Margaret is 82. She taught primary school, loves her roses, and would rather not have a shower today.</p>
+      <p>Spend a few minutes talking with her. She does not have to say yes for this to go well: what matters is how you listen and how you respect her choice.</p>
+      <div class="note">
+        <h2>Before you start</h2>
+        <ul>
+          <li>This is a fictional role-play. Margaret is played by AI.</li>
+          <li>Do not share personal details about yourself or anyone else. What you say is processed by online services.</li>
+          <li>You can pause and get help at any time.</li>
+        </ul>
+      </div>
+      <button id="start" class="primary">Start conversation</button>
+      <p class="hint-text">Works best in Chrome, which will ask to use your microphone. You can also type.</p>
+      <p id="intro-status" class="notice" role="alert"></p>
+    </section>
+
+    <section id="conversation" hidden>
+      <header>
+        <div>
+          <h1>Margaret</h1>
+          <p class="hint-text">Fictional role-play</p>
+        </div>
+        <div class="actions">
+          <button id="help">Pause and get help</button>
+          <button id="end">End session</button>
+        </div>
+      </header>
+
+      <div id="scroller" tabindex="0" aria-label="Conversation so far">
+        <ol id="transcript" role="log"></ol>
+        <pre id="debug" hidden></pre>
+      </div>
+
+      <footer>
+        <p id="status-line"><span id="dot" aria-hidden="true"></span><span id="status" role="status"></span></p>
+        <p id="notice" class="notice" role="alert"></p>
+        <button id="restart" hidden>Start a new conversation</button>
+        <button id="talk" class="primary">Hold to talk</button>
+        <form id="composer">
+          <label for="message">Or type</label>
+          <input id="message" autocomplete="off" maxlength="1000">
+          <button id="send">Send</button>
+        </form>
+      </footer>
+    </section>
+
+    <section id="paused" class="page" hidden>
+      <h1 tabindex="-1">Role-play paused</h1>
+      <p id="pause-text" class="lead"></p>
+      <p>If you would like support, please speak to your trainer.</p>
+      <div class="actions">
+        <button id="continue" class="primary">Continue</button>
+        <button id="stop">Stop</button>
+      </div>
+      <p id="pause-status" class="notice" role="alert"></p>
+    </section>
+
+    <section id="feedback" class="page" hidden>
+      <h1 tabindex="-1">Your feedback</h1>
+      <p class="lead">Margaret did not need to have a shower for this to go well. What matters is how you listened and respected her choice.</p>
+      <div id="feedback-areas"></div>
+      <p class="hint-text">This feedback is written by AI and can be wrong. Talk it over with your trainer.</p>
+      <button id="again" class="primary">Start a new conversation</button>
+      <pre id="feedback-debug" hidden></pre>
+    </section>
+
+    <section id="stopped" class="page" hidden>
+      <h1 id="safety-heading" tabindex="-1"></h1>
+      <div id="safety-message"></div>
+    </section>
+  </main>
+  <script src="/static/voice.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
